@@ -33,7 +33,7 @@ My solo research lab.
 
 ## What I'm thinking about
 
-- **How sure is a pass rate?** 26 out of 27 looks like 96%. With that few tests, the true rate could easily be 85%.
+- **How sure is a pass rate?** 26 out of 27 looks like 96%. With that few tests, all I can say is that the true rate is probably between 82% and 99%.
 - **Where do prediction markets get it wrong?** On Kalshi, cheap long shots [win far less often than they need to](https://www2.gwu.edu/~forcpgm/2026-001.pdf) to break even.
 - **Can you backtest an LLM forecaster at all?** If the model has already read the answer, [the score means little](https://arxiv.org/abs/2506.00723).
 - **When should you retrain a long-running agent, and when should you patch it?**
