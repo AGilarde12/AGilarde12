@@ -36,6 +36,12 @@ Before that I led an 8-person AI and data team at **Roofr**, and spent 2+ years 
 <img src="assets/signaldesk.png" width="100%" alt="SignalDesk home screen: a ranked list of companies running open AI models, with each one's score, why it scored, who to contact and which team it goes to.">
 </a>
 
+| Which models each company uses | Why it scored |
+|---|---|
+| <img src="assets/usage.png" alt="Mira's daily tokens by AI model, showing it switch to a new model in late October"> | <img src="assets/fit.png" alt="Why Mira scored 92 out of 100 for fit, with evidence for each point"> |
+| **Who is worth calling** | **An agent that answers with charts** |
+| <img src="assets/field.png" alt="Companies plotted by fit and intent, with the sales cut shaded"> | <img src="assets/chat.png" alt="The chat agent answering whether the top spot depends on the scoring weights"> |
+
 **Kalshi pricing study** tests 4,136 prediction markets against what really happened. [Code](https://github.com/AGilarde12/kalshi-calibration)
 
 **Local models:** I run Gemma 4 and Qwen on a Mac Studio, fine-tune image models on an AMD GPU, and use Claude where a frontier model does the job better.
