@@ -8,12 +8,18 @@ Before that I led an 8-person AI and data team at **Roofr**, and spent 2+ years 
 
 ## What I've led
 
+**Jane App: data science for growth**
+- Designed an agentic experimentation system: Claude helps design A/B tests, and agents handle the follow-up analysis.
+- Architected the data layer that lets people and AI agents query product behavior.
+
 **Roofr: AI and data, team of 8**
 - Built a sales copilot that cut deal prep from ~2 hours to ~5 minutes per account.
 - Saved ~$200K a year by building datasets in-house instead of buying them.
 - Tested a new supplier onboarding flow on ~4,700 users. First connections rose 63%, and it shipped to everyone.
 
-**FPV Ventures: AI for investing**
+**FPV Ventures: investing, and the AI behind it**
+- Worked deals end to end, from sourcing through diligence to term sheet.
+- Sourced companies both ways: in person through relationships, and automatically with agents.
 - Built agents that read data rooms and drafted investment memos, taking days of work down to minutes.
 - Tested them on ~200 labeled questions. Hallucinations fell ~80%, and cost per memo fell ~60%.
 - Built win/loss modeling that supported a $1.5M deployment that produced $500K in annual contract value and 8 enterprise design partnerships in 120 days.
