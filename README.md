@@ -18,11 +18,14 @@ Before that I led an 8-person AI and data team at **Roofr**, and spent 2+ years 
 - Tested a new supplier onboarding flow on ~4,700 users. First connections rose 63%, and it shipped to everyone.
 
 **FPV Ventures: investing, and the AI behind it**
-- Worked deals end to end, from sourcing through diligence to term sheet.
-- Sourced companies both ways: in person through relationships, and automatically with agents.
+- Led 4 deals and supported 5 more, from sourcing through diligence to term sheet.
+- Used agents to review hundreds of companies, and worked 20 to 30 of them end to end.
 - Built agents that read data rooms and drafted investment memos, taking days of work down to minutes.
 - Tested them on ~200 labeled questions. Hallucinations fell ~80%, and cost per memo fell ~60%.
-- Built win/loss modeling that supported a $1.5M deployment that produced $500K in annual contract value and 8 enterprise design partnerships in 120 days.
+
+**Bullpen Capital: investing**
+- Worked 20+ deals end to end.
+- Reviewed thousands of companies, sourced through agents and relationships.
 
 **Northeast Bank: Manager, Analytics & Innovation**
 - Built the bank's first automation system and used it to overhaul how it handled Paycheck Protection Program loans.
