@@ -22,6 +22,7 @@ Before that I led an 8-person AI and data team at **Roofr**, and spent 2+ years 
 - Used agents to review hundreds of companies, and worked 20 to 30 of them end to end.
 - Built agents that read data rooms and drafted investment memos, taking days of work down to minutes.
 - Tested them on ~200 labeled questions. Hallucinations fell ~80%, and cost per memo fell ~60%.
+- Built win/loss modeling that supported a $1.5M deployment, which produced $500K in annual contract value and 8 enterprise design partnerships in 120 days.
 
 **Bullpen Capital: investing**
 - Worked 20+ deals end to end.
